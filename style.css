@@ -1,0 +1,55 @@
+body {
+  background: #050607;
+  color: #e5ffe5;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+h1 {
+  color: #7CFF4F;
+  text-shadow: 0 0 8px #39FF14;
+}
+button {
+  background: #111;
+  border: 1px solid #39FF14;
+  color: #e5ffe5;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin: 4px;
+  cursor: pointer;
+  box-shadow: 0 0 6px #39FF14;
+}
+button.red {
+  border-color: #ff4f4f;
+  box-shadow: 0 0 6px #ff4f4f;
+}
+button.secondary {
+  border-color: #7CFF4F;
+  box-shadow: none;
+}
+input, select {
+  padding: 6px;
+  margin: 4px;
+  border-radius: 4px;
+  border: 1px solid #39FF14;
+  background: #020303;
+  color: #e5ffe5;
+}
+pre {
+  background: #060909;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #39FF14;
+}
+.menu button {
+  width: 150px;
+}
+.tab-buttons button {
+  width: auto;
+}
+.game-card {
+  border: 1px solid #39FF14;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 6px 0;
+  background: #050708;
+}
